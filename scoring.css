@@ -61,10 +61,8 @@
   position: absolute;
   top: 12px;
   left: 12px;
-  font-family: var(--font-mono);
-  font-size: 9px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-family: var(--font-display);
+  font-size: 14px;
   color: var(--bg);
   background: var(--accent2);
   padding: 4px 8px;
@@ -72,9 +70,8 @@
 
 /* ---- Card info ---- */
 .scoring-year {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.12em;
+  font-family: var(--font-display);
+  font-size: 15px;
   color: var(--accent2);
   margin-bottom: 6px;
 }
@@ -90,24 +87,21 @@
 }
 
 .scoring-type {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.1em;
+  font-family: var(--font-display);
+  font-size: 15px;
   color: #7A5A62;
   margin-bottom: 4px;
 }
 
 .scoring-role {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.08em;
+  font-family: var(--font-display);
+  font-size: 15px;
   color: var(--accent);
 }
 
 .scoring-footnote {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.08em;
+  font-family: var(--font-display);
+  font-size: 16px;
   color: #7A5A62;
   margin-top: 48px;
   padding-top: 24px;

@@ -41,10 +41,8 @@
 }
 
 .upcoming-date {
-  font-family: var(--font-mono);
-  font-size: 11px !important;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-family: var(--font-display);
+  font-size: 16px !important;
   color: var(--accent2) !important;
 }
 
@@ -58,10 +56,8 @@
 }
 
 .year-label {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-family: var(--font-display);
+  font-size: 16px;
   color: var(--accent);
   margin-bottom: 28px;
   padding-bottom: 12px;
@@ -106,10 +102,8 @@
 }
 
 .cover-placeholder-text {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-family: var(--font-display);
+  font-size: 15px;
   color: #7A6A54;
   text-align: center;
   padding: 12px;
@@ -122,10 +116,8 @@
 }
 
 .release-type {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-family: var(--font-display);
+  font-size: 15px;
   color: var(--accent);
 }
 
@@ -139,9 +131,8 @@
 }
 
 .release-year {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.08em;
+  font-family: var(--font-display);
+  font-size: 15px;
   color: #7A6A54;
 }
 
@@ -153,10 +144,8 @@
 }
 
 .stream-link {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-family: var(--font-display);
+  font-size: 15px;
   color: var(--accent2);
   transition: opacity 0.15s;
 }

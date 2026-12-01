@@ -35,15 +35,6 @@
   border-bottom: 1px solid #2A2218;
 }
 
-.cinema-eyebrow {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: #7FA8B8;
-  margin-bottom: 16px;
-}
-
 .cinema-title {
   font-family: var(--font-display);
   font-size: clamp(56px, 8vw, 100px);
@@ -88,15 +79,6 @@
   flex-wrap: wrap;
 }
 
-.video-label {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: #7FA8B8;
-  white-space: nowrap;
-}
-
 .featured-title {
   font-family: var(--font-display);
   font-size: clamp(28px, 4vw, 48px);
@@ -107,9 +89,8 @@
 }
 
 .featured-sub {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  letter-spacing: 0.06em;
+  font-family: var(--font-display);
+  font-size: 17px;
   color: #7A6A54;
   margin-left: auto;
   white-space: nowrap;
@@ -152,9 +133,8 @@
 }
 
 .video-card-sub {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.06em;
+  font-family: var(--font-display);
+  font-size: 16px;
   color: #7A6A54;
 }
 

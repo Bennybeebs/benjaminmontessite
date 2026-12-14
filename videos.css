@@ -18,7 +18,7 @@
 }
 
 .nav-links--dark a {
-  color: #7A6A54;
+  color: #8F7E68;
 }
 
 .nav-links--dark a:hover {
@@ -91,7 +91,7 @@
 .featured-sub {
   font-family: var(--font-display);
   font-size: 17px;
-  color: #7A6A54;
+  color: #8F7E68;
   margin-left: auto;
   white-space: nowrap;
 }
@@ -135,18 +135,18 @@
 .video-card-sub {
   font-family: var(--font-display);
   font-size: 16px;
-  color: #7A6A54;
+  color: #8F7E68;
 }
 
 /* ---- Footer override for dark background ---- */
 .footer--dark {
   background: #0D0200;
   border-top: 1px solid #2A2218;
-  color: #7A6A54;
+  color: #8F7E68;
 }
 
 .footer--dark .footer-social a {
-  color: #7A6A54;
+  color: #8F7E68;
 }
 
 .footer--dark .footer-social a:hover {

@@ -6,6 +6,7 @@
   --bg:      #0D0200;
   --text:    #F0DEC8;
   --accent:  #8C1A30;   /* deep burgundy */
+  --accent-text: #C9607A; /* burgundy lightened to pass WCAG AA contrast as text */
   --accent2: #C09035;   /* antique gold */
   --line:    #2A0800;
 
@@ -52,11 +53,11 @@ a { color: inherit; text-decoration: none; }
   list-style: none;
   font-family: var(--font-display);
   font-size: 18px;
-  color: #7A6A54;
+  color: #8F7E68;
 }
 
 .nav-links a {
-  color: #7A6A54;
+  color: #8F7E68;
   transition: color 0.15s;
 }
 
@@ -168,14 +169,14 @@ a { color: inherit; text-decoration: none; }
   font-weight: 400;
   font-style: italic;
   letter-spacing: 0;
-  color: #7A6A54;
+  color: #8F7E68;
   line-height: 1.2;
 }
 
 .hero-sub {
   font-family: var(--font-display);
   font-size: 18px;
-  color: #7A6A54;
+  color: #8F7E68;
   line-height: 1.7;
   margin-bottom: 40px;
   max-width: 480px;
@@ -214,7 +215,7 @@ a { color: inherit; text-decoration: none; }
 .btn-ghost {
   font-family: var(--font-display);
   font-size: 16px;
-  color: #7A6A54;
+  color: #8F7E68;
   border-bottom: 1px solid var(--line);
   padding-bottom: 2px;
   transition: color 0.15s, border-color 0.15s;
@@ -246,7 +247,7 @@ a { color: inherit; text-decoration: none; }
 .filter-btn {
   font-family: var(--font-display);
   font-size: 16px;
-  color: #7A6A54;
+  color: #8F7E68;
   background: none;
   border: none;
   border-bottom: 2px solid transparent;
@@ -328,7 +329,7 @@ a { color: inherit; text-decoration: none; }
 .card-tag {
   font-family: var(--font-display);
   font-size: 16px;
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .card-title {
@@ -343,7 +344,7 @@ a { color: inherit; text-decoration: none; }
 .card-meta {
   font-family: var(--font-display);
   font-size: 16px;
-  color: #7A6A54;
+  color: #8F7E68;
   margin-top: 6px;
 }
 
@@ -382,7 +383,7 @@ a { color: inherit; text-decoration: none; }
 .meta-item dt {
   font-family: var(--font-display);
   font-size: 15px;
-  color: var(--accent);
+  color: var(--accent-text);
   margin-bottom: 6px;
 }
 
@@ -496,7 +497,7 @@ a { color: inherit; text-decoration: none; }
 .contact-social-link {
   font-family: var(--font-display);
   font-size: 16px;
-  color: var(--accent);
+  color: var(--accent-text);
   text-decoration: none;
   transition: color 0.2s;
 }
@@ -520,7 +521,7 @@ a { color: inherit; text-decoration: none; }
   padding: 24px 56px;
   font-family: var(--font-display);
   font-size: 16px;
-  color: #7A6A54;
+  color: #8F7E68;
 }
 
 .footer-social {
@@ -532,7 +533,7 @@ a { color: inherit; text-decoration: none; }
 .footer-social a {
   font-family: var(--font-display);
   font-size: 16px;
-  color: #7A6A54;
+  color: #8F7E68;
   transition: color 0.15s;
 }
 

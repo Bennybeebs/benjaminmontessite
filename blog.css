@@ -6,34 +6,34 @@
   padding: 56px 56px 80px;
   display: flex;
   flex-direction: column;
-  gap: 2px;
   max-width: 860px;
   margin: 0 auto;
   width: 100%;
   box-sizing: border-box;
 }
 
-/* ---- Post card (index) ---- */
+/* ---- Post row (index) ---- */
 .post-card {
   display: block;
   text-decoration: none;
-  border: 1px solid var(--line);
-  background: var(--bg);
-  transition: border-color 0.2s, background 0.2s;
-  padding: 0 0 20px;
+  border-bottom: 1px solid var(--line);
+  padding: 36px 0;
 }
 
-.post-card + .post-card {
-  border-top: none;
+.post-card:first-child {
+  border-top: 1px solid var(--line);
 }
 
-.post-card:hover {
-  border-color: var(--accent);
-  background: rgba(140, 26, 48, 0.04);
+.post-card .post-title {
+  transition: color 0.2s;
+}
+
+.post-card:hover .post-title {
+  color: var(--accent2);
 }
 
 .post-header {
-  padding: 28px 32px 16px;
+  padding-bottom: 12px;
 }
 
 .post-meta {
@@ -63,21 +63,11 @@
   font-size: 15px;
   line-height: 1.7;
   color: #9A7880;
-  padding: 0 32px;
-  margin-bottom: 16px;
 }
 
 .post-excerpt em {
   font-style: italic;
   color: var(--accent2);
-}
-
-.post-read {
-  display: inline-block;
-  margin-left: 32px;
-  font-family: var(--font-display);
-  font-size: 16px;
-  color: var(--accent-text);
 }
 
 /* ============================================================
@@ -166,21 +156,26 @@
 .home-blog-list {
   display: flex;
   flex-direction: column;
-  gap: 20px;
   margin-bottom: 36px;
 }
 
 .home-post-card {
   display: block;
   text-decoration: none;
-  border: 1px solid var(--line);
-  padding: 24px 28px;
-  background: var(--bg);
-  transition: border-color 0.2s;
+  border-bottom: 1px solid var(--line);
+  padding: 28px 0;
 }
 
-.home-post-card:hover {
-  border-color: var(--accent);
+.home-post-card:first-child {
+  border-top: 1px solid var(--line);
+}
+
+.home-post-card .home-post-title {
+  transition: color 0.2s;
+}
+
+.home-post-card:hover .home-post-title {
+  color: var(--accent2);
 }
 
 .home-post-meta {
@@ -221,9 +216,7 @@
 @media (max-width: 768px) {
   .blog-main { padding: 36px 24px 56px; }
   .post-article { padding: 40px 24px 72px; }
-  .post-header { padding: 22px 20px 14px; }
-  .post-excerpt { padding: 0 20px; }
-  .post-read { margin-left: 20px; }
+  .post-card { padding: 28px 0; }
   .home-blog { padding: 56px 24px; }
   .home-blog-header { flex-direction: column; align-items: flex-start; gap: 16px; }
 }

@@ -63,6 +63,14 @@ a { color: inherit; text-decoration: none; }
 
 .nav-links a:hover { color: var(--text); }
 
+.nav-links a.nav-active,
+.nav-links--dark a.nav-active--dark {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+}
+
 .nav-shop { opacity: 0.45; cursor: default; }
 .nav-scoring { color: var(--accent2) !important; }
 

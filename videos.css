@@ -25,10 +25,6 @@
   color: #E8D8BC;
 }
 
-.nav-active--dark {
-  color: #C97A3D !important;
-}
-
 /* ---- Cinema header ---- */
 .cinema-header {
   padding: 72px 56px 56px;
